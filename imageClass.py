@@ -6,7 +6,6 @@
 from graphics import *
 
 class ImageH:
-
     """A image class for Hangman creates the different images required
     for a Hangman game. The hanging location is initialized in the class.
     The images are drawn using drawImage() method with a parameter for
@@ -136,8 +135,6 @@ def main():
 
     hImages.clearScreen()
 
-
-        
 
 
 if __name__ == "__main__":

@@ -7,6 +7,7 @@ from graphics import *
 from Button import *
 from imageClass import *
 from time import sleep
+import os
 
 class HangmanGameMethods:
     """Attributes of this Hangman Class are as follows. 
@@ -20,8 +21,11 @@ class HangmanGameMethods:
 
         self.topic = topic
 
+        # create file path
+        filepath = os.path.join("documents", topic + ".txt")
+
         # open the file of the selected topic
-        file = open(topic + ".txt", mode = "r")
+        file = open(filepath, mode = "r")
 
         # reads the file
         topicFile = file.read()
