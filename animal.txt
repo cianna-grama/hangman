@@ -1,0 +1,26 @@
+			Horse
+Donkey	Tiger		Panther
+Leopard	Cheetah		Elephant
+Polarbear	Turtle	Tortoise	Crocodile
+Rabbit	Porcupine		
+Pigeon	Albatross		
+Dolphin		Whale	Alligator
+Eagle	Flying squirrel	Ostrich	
+Goat	Jackal		Armadillo
+	Goose	Arctic fox	Wolf
+Beagle	Gorilla	Chimpanzee	Monkey
+Beaver	Orangutan	Antelope	
+Badger	Giraffe	Hermit Crab	Giant Panda
+Hamster	Cobra	Hammerhead shark	Camel
+Hawk	Deer	Chameleon	Hippopotamus
+Jaguar	Chihuahua	King Cobra	Ibex
+Lizard	Koala	Kangaroo	Iguana
+Llama	Chinchillas	Dodo	Jellyfish
+Rhinoceros	Hedgehog	Zebra	Possum
+Wombat	Bison	Bull	Buffalo
+Sheep	Meerkat	Mouse	Otter
+Sloth		Vulture	Flamingo
+Racoon	Mole	Duck	Swan
+Lynx	Monitor lizard	Elk	Boar
+Lemur	Mule	Baboon	Mammoth
+Blue whale		Snake	Peacock
